@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="PartyPlannerApp.Party">
+    <Position X="5.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAFAAAQIEAAAICAAQAAAAAAAAAIAAAAAAAgBA=</HashCode>
+      <FileName>Classes\Party.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Location">
+    <Position X="8.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIIAAAAAQAAAAAAAAAAAIAAAAAAAA=</HashCode>
+      <FileName>Classes\Location.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Todo">
+    <Position X="8.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Todo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Guest">
+    <Position X="3.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAAMAAAAQABAAAAAAAEAAgAAAAAAA=</HashCode>
+      <FileName>Classes\Guest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Consumable">
+    <Position X="5.75" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAgAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Consumable.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Decoration">
+    <Position X="3.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAASAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Decoration.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Drink">
+    <Position X="8" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAASAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Drink.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PartyPlannerApp.Snack">
+    <Position X="5.75" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAASAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Snack.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
